@@ -1,0 +1,44 @@
+{
+  "seed": 20261130,
+  "rows": [
+    {
+      "D": 4,
+      "n": 10000,
+      "min_reversal_s": 4.010441389693838,
+      "max_single_recruit_transfer_s": -0.01044138969383884,
+      "violations": 0,
+      "com_energy_error": 8.881784197001252e-16
+    },
+    {
+      "D": 10,
+      "n": 10000,
+      "min_reversal_s": 4.633018130528887,
+      "max_single_recruit_transfer_s": -0.6330181305288912,
+      "violations": 0,
+      "com_energy_error": 8.881784197001252e-16
+    },
+    {
+      "D": 11,
+      "n": 10000,
+      "min_reversal_s": 5.542512067438395,
+      "max_single_recruit_transfer_s": -1.542512067438395,
+      "violations": 0,
+      "com_energy_error": 1.7763568394002505e-15
+    },
+    {
+      "D": 12,
+      "n": 10000,
+      "min_reversal_s": 5.308371790622093,
+      "max_single_recruit_transfer_s": -1.3083717906220922,
+      "violations": 0,
+      "com_energy_error": 1.7763568394002505e-15
+    }
+  ],
+  "photon_threshold_E_over_m": {
+    "30": 3.863703305156274,
+    "60": 2.0,
+    "90": 1.4142135623730951,
+    "120": 1.1547005383792517,
+    "180": 1.0
+  }
+}

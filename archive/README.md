@@ -1,0 +1,9 @@
+# Historical and concept archive
+
+- `C204-concept-art/` preserves recovered C204 illustrations, cutaways, and the historical diagram/reference image. These do not document any physically validated device, and attribution and provenance of the historical diagram should be independently verified before republication outside this archive. The generated cutaways and infographics are conceptual illustrations.
+- `fiction-inspired/` preserves the exploratory Gallifreyan/RSVU visualization and Rosetta Stone decipherment helper. Fictional sources and speculative glyph associations are not scientific evidence; the script itself labels its transcriptions and working glosses as unverified.
+- [Titor worldline draft](../papers/Titor-Worldline-Proof.pdf) is a versioned historical analysis from November 25, 2026, not a verified proof of a practical device. Its statement about certification of the Riemann hypothesis is unverified and is not adopted as a premise of the current research archive. Design numbers in the draft are historical proposals, not requirements or operating guidance.
+- [Research pass 02](../notes/rsvu_research_pass_02.md) contains an early intrinsic-mass hypothesis now superseded by the [unified research note](../notes/RSVU_Unified_Research.md). It is retained in original form to document changes in the model.
+- The congressional report is represented by a technical-only extract, with original printed pagination and layout preserved. The full mixed historical/technical report, private correspondence, recipient lists, commercial book source, unrelated compression prototypes, and market/trading tools are outside this technical archive.
+
+Byte-identical duplicate files have been represented once. Filenames containing Windows-incompatible punctuation were made portable; see the source manifest for exact original names. No new experimental observations have been manufactured.

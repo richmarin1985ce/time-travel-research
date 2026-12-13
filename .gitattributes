@@ -1,0 +1,13 @@
+# Preserve checksummed original bytes across operating systems.
+*.csv -text whitespace=cr-at-eol
+*.json -text
+*.py -text
+*.md -text
+*.pdf binary
+*.png binary
+*.jpg binary
+*.zip binary
+*.stl -text -diff
+*.scad -text
+*.txt -text
+*.tsv -text
