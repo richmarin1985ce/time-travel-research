@@ -1,0 +1,17 @@
+part_id,configurations,part_or_resource,quantity,required_or_optional,selection_specification,substitution,energy_channel,procurement_or_reference,validation_status
+P01,R02-A,Flat passive tray,1,required,Stable nonpowered and no sharp edges,Existing P01 tray or cardboard,E0,../../prototype/P01/,Not physically fit-tested
+P02,R02-A,Inert numbered paper coupon,2,required,Distinct visual IDs,Printed card,E0,Office supplies,Protocol only
+P03,R02-A;R02-B;R02-C;R02-D;R02-E,Camera or phone,1,required,Ordinary video or photo capture with originals retained,Existing consumer camera,E1,Use supplied manual,Not calibrated
+P04,R02-A;R02-B;R02-C;R02-D,Fixed stand,1,optional,Stable tabletop mount,Existing secure shelf or tripod,E0,Use supplied manual,Protocol only
+P05,R02-B;R02-C;R02-E,Independent battery clocks,2,required,Unmodified clocks with known display increment,Consumer clocks or research-grade timebase for qualified labs,E1,Use supplied manuals,Not metrologically traceable
+P06,R02-B;R02-C;R02-E,Room thermometer,1,required,Ordinary indoor instrument,Existing temperature logger,E1,Use supplied manual,Calibration pending
+P07,R02-C,Measuring tape,1,required,Existing stable surface height separation,Ruler,E0,Existing measuring tool,Calibration pending
+P08,R02-D,Battery visible indicator lamp,1,required,As-sold broad diffuse steady indicator,Normal flashlight aimed at card,E3,Use supplied manual,Not quantum instrumentation
+P09,R02-D,Matte card,1,required,Nonreflective visible background,Plain paper,E0,Office supplies,Protocol only
+P10,R02-E,Protective case,1,required,Ordinary padded case for intact clocks,Existing pouch,E0,Use supplied manual,Protocol only
+P11,R02-F;R02-G;R02-H,Computer,1,required,Python compatible laptop or workstation,Free hosted notebook,E4,Existing computer,Software tested locally
+P12,R02-F;R02-G;R02-H,Python,1,required,Version per computation record,Local virtual environment,E4,https://www.python.org/,See run record
+P13,R02-F;R02-G;R02-H,NumPy,1,required,Version per computation requirements,Compatible Python environment,E4,https://numpy.org/,See run record
+P14,R02-F;R02-G;R02-H,Matplotlib,1,required,Version per computation requirements,Compatible Python environment,E4,https://matplotlib.org/,See run record
+P15,R02-B;R02-C;R02-E,Traceable time reference / optical laboratory service,1,optional,Qualified metrology laboratory appropriate to measurand,Published comparison data as educational benchmark,E1,https://www.nist.gov/pml/time-and-frequency-division/time-services/calibration-services-time-and-frequency-division,Not engaged
+P16,ALL,Research log and analysis templates,1,required,Preserve raw observations and hash originals,CSV and text editor,E0,../validation/,Draft

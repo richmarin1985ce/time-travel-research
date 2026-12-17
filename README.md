@@ -2,6 +2,10 @@
 
 Public research archive for the **Recursive Single Vector Universe (RSVU)**, stationary-spacetime mathematics, and proposed C101 temporal displacement concept. This collection preserves the original research files, numerical experiments, concept illustrations, and preliminary mechanical fixture for independent examination.
 
+## v0.02 — Public experimental research hub
+
+**[Explore the v0.02 release](v002/README.md)** (17 December 2026): eight research configurations, three working papers, linked literature spreadsheet, parts and trial registers, benchmarked computations and quantum probability imaging. No physical time machine, independent certification or backward arrival is demonstrated.
+
 ## Start here
 
 | Material | Description |

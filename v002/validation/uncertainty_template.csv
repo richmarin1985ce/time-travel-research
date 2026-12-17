@@ -1,0 +1,7 @@
+component_id,quantity,unit,distribution,standard_uncertainty,sensitivity_coefficient,source_or_calibration,correlation_group,notes
+U01,display_resolution,s,,,,,,Determine quantization model
+U02,time_synchronization,s,,,,,,Reference comparison
+U03,oscillator_drift,s,,,,,,Estimate using baseline and stability data
+U04,temperature_response,s,,,,,,Use calibrated sensitivity or conservative model
+U05,transport_correction,s,,,,,,If applicable
+U06,analysis_or_sampling,s,,,,,,Verify frame timing or event indexing

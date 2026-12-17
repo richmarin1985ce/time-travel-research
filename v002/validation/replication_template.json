@@ -1,0 +1,21 @@
+{
+  "schema_version": "0.02",
+  "status": "NOT_REVIEWED",
+  "claim_id": null,
+  "protocol_revision": null,
+  "commit_sha": null,
+  "artifact_sha256": null,
+  "raw_data_sha256": [],
+  "reviewer_name": null,
+  "reviewer_affiliation": null,
+  "independent": null,
+  "conflicts": null,
+  "method": null,
+  "uncertainty": null,
+  "finding": null,
+  "scope": null,
+  "date_utc": null,
+  "external_certificate_issuer": null,
+  "external_certificate_id": null,
+  "external_verification_url": null
+}

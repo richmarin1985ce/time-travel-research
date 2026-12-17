@@ -1,0 +1,1 @@
+trial_id,configuration_id,protocol_revision,condition_blinded,start_utc,end_utc,reference_clock_id,test_clock_id,payload_id,initial_offset_s,final_offset_s,height_difference_m,temperature_start_C,temperature_end_C,raw_file_sha256,calibration_record,excluded,exclusion_reason,notes

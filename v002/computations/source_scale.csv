@@ -1,0 +1,6 @@
+provenance,comparison_energy_J,assumed_radius_m,mass_equivalent_kg,compactness
+calculated comparison only,0,0.1,0.0,0.0
+calculated comparison only,1,0.1,1.1126500560536185e-17,1.6525435279396072e-43
+calculated comparison only,100,0.1,1.1126500560536184e-15,1.6525435279396072e-41
+calculated comparison only,10000,0.1,1.1126500560536185e-13,1.6525435279396072e-39
+calculated comparison only,1000000.0,0.1,1.1126500560536185e-11,1.6525435279396071e-37

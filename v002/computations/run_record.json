@@ -1,0 +1,164 @@
+{
+  "provenance": "deterministic analytic and numerical checks only",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "checks": [
+    {
+      "id": "T01",
+      "description": "exact SI c",
+      "observed": 299792458.0,
+      "expected": 299792458.0,
+      "absolute_tolerance": 0,
+      "passed": true
+    },
+    {
+      "id": "T02",
+      "description": "proper-time fraction beta=.6",
+      "observed": 0.8,
+      "expected": 0.8,
+      "absolute_tolerance": 1e-14,
+      "passed": true
+    },
+    {
+      "id": "T03",
+      "description": "weak-field fractional rate 1 m",
+      "observed": 1.0911369672198217e-16,
+      "expected": 1.09114e-16,
+      "absolute_tolerance": 1e-21,
+      "passed": true
+    },
+    {
+      "id": "T04",
+      "description": "prescribed closure q=1/beta",
+      "observed": 0.0,
+      "expected": 0.0,
+      "absolute_tolerance": 1e-21,
+      "passed": true
+    },
+    {
+      "id": "T05",
+      "description": "proper time positive at q=1.3",
+      "observed": 1.0,
+      "expected": 1.0,
+      "absolute_tolerance": 0,
+      "passed": true
+    },
+    {
+      "id": "T06",
+      "description": "negative coordinate interval at q=1.3",
+      "observed": 1.0,
+      "expected": 1.0,
+      "absolute_tolerance": 0,
+      "passed": true
+    },
+    {
+      "id": "T07",
+      "description": "flat q=0, beta=.8 proper-time ratio",
+      "observed": 0.5999999999999999,
+      "expected": 0.6,
+      "absolute_tolerance": 1e-14,
+      "passed": true
+    },
+    {
+      "id": "T08",
+      "description": "Bell normalization",
+      "observed": 0.9999999999999998,
+      "expected": 1.0,
+      "absolute_tolerance": 1e-14,
+      "passed": true
+    },
+    {
+      "id": "T09",
+      "description": "Bell marginal I/2",
+      "observed": 1.1102230246251565e-16,
+      "expected": 0.0,
+      "absolute_tolerance": 1e-14,
+      "passed": true
+    },
+    {
+      "id": "T10",
+      "description": "CHSH ideal",
+      "observed": 2.8284271247461894,
+      "expected": 2.8284271247461903,
+      "absolute_tolerance": 1e-14,
+      "passed": true
+    },
+    {
+      "id": "T11",
+      "description": "rational phase return",
+      "observed": 0.0,
+      "expected": 0.0,
+      "absolute_tolerance": 1e-14,
+      "passed": true
+    },
+    {
+      "id": "T12",
+      "description": "collinear null mass",
+      "observed": 0.0,
+      "expected": 0.0,
+      "absolute_tolerance": 1e-14,
+      "passed": true
+    },
+    {
+      "id": "T13",
+      "description": "opposed null mass",
+      "observed": 2.0,
+      "expected": 2.0,
+      "absolute_tolerance": 1e-14,
+      "passed": true
+    },
+    {
+      "id": "T14",
+      "description": "illustrative 1 J / 0.1 m compactness",
+      "observed": 1.6525435279396072e-43,
+      "expected": 1.65e-43,
+      "absolute_tolerance": 1e-45,
+      "passed": true
+    },
+    {
+      "id": "T15",
+      "description": "zero energy compactness",
+      "observed": 0.0,
+      "expected": 0.0,
+      "absolute_tolerance": 0,
+      "passed": true
+    },
+    {
+      "id": "T16",
+      "description": "conditional interference identity",
+      "observed": 7.771561172376096e-16,
+      "expected": 0.0,
+      "absolute_tolerance": 1e-14,
+      "passed": true
+    },
+    {
+      "id": "T17",
+      "description": "marker choice-independent marginal",
+      "observed": 4.440892098500626e-16,
+      "expected": 0.0,
+      "absolute_tolerance": 1e-14,
+      "passed": true
+    },
+    {
+      "id": "T18",
+      "description": "density matrix positivity",
+      "observed": 1.0,
+      "expected": 1.0,
+      "absolute_tolerance": 0,
+      "passed": true
+    },
+    {
+      "id": "T19",
+      "description": "density matrix trace",
+      "observed": 0.0,
+      "expected": 0.0,
+      "absolute_tolerance": 1e-14,
+      "passed": true
+    }
+  ],
+  "passed": 19,
+  "total": 19,
+  "physical_measurement": false,
+  "independent_certification": false
+}

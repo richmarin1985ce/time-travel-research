@@ -1,0 +1,12 @@
+benchmark_id,configuration_id,quantity,reference_value,unit,basis,source_ids,status
+B01,R02-F,c,299792458,m/s,Exact SI defined value,R15,external reference
+B02,R02-C,delta_fractional_rate_per_m,1.09114e-16,1/m,Weak-field g=9.80665 assumed,R03;R04,calculated reference
+B03,R02-C,redshift_per_mm,1.09114e-19,dimensionless,Weak-field approximation,R03,calculated reference
+B04,R02-E,inertial_proper_time_at_beta_0.6,0.8,ratio,Special relativity,R04;R05,analytic check
+B05,R02-F,closure_q_at_beta_0.8,1.25,dimensionless,Prescribed metric,R01;R06,conditional geometry
+B06,R02-G,Bell_CHSH_ideal,2.82842712474619,dimensionless,Ideal Bell state,R12,analytic check
+B07,R02-G,signal_marginal_any_marker_basis,0.5,probability,Ideal maximally entangled state,R10;R11,analytic check
+B08,R02-H,sqrt2_winding_exact_return,none,dimensionless,Irrationality proof,R02,mathematical benchmark
+B09,R02-H,opposed_equal_null_momenta_mass_energy_ratio,2,dimensionless,Invariant mass relation,R15,analytic check
+B10,R02-B,clock_frequency_stability,not supplied,dimensionless,Use Allan deviation and actual timebase,R16,physical pending
+B11,ALL,uncertainty_and_traceability,not supplied,s,Use traceable GUM-compatible measurement model,R17;R18;R19,physical pending

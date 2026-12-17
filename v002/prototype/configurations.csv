@@ -1,0 +1,9 @@
+configuration_id,configuration,energy_channel,scope,primary_observable,control,status
+R02-A,Passive P01 fit,E0 passive,physical,Identity and position,Empty tray and alternate coupon,protocol only
+R02-B,Dual clock comparator,E1 conventional electronics,physical,Clock offset and drift,Co-location and swap,protocol only
+R02-C,Height comparison,E2 potential comparison plus E1,physical,Relative rate versus resolution,Same height and swapped clocks,protocol only
+R02-D,Event-order marker,E3 visible light plus E1,physical,Frame order and missed transitions,No transition,protocol only
+R02-E,Portable clock reunion,E0 transport plus E1,physical,Reunion offset,No transport and clock swap,protocol only
+R02-F,Metric digital test bench,E4 mathematical model,simulation,Coordinate and proper elapsed,Flat metric q=0,computed
+R02-G,Quantum virtual detector,E4 quantum model,simulation,Conditional and marginal probability,Trace and basis invariance,computed
+R02-H,Recurrence and invariant mass,E4 mathematical model,simulation,Phase mismatch and inertial mass,Rational and collinear limits,computed
