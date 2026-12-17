@@ -1,0 +1,43 @@
+test_90_longitude (test_navigation.CoordinateTests.test_90_longitude) ... ok
+test_enu_origin (test_navigation.CoordinateTests.test_enu_origin) ... ok
+test_enu_roundtrip (test_navigation.CoordinateTests.test_enu_roundtrip) ... ok
+test_equator (test_navigation.CoordinateTests.test_equator) ... ok
+test_height_boundaries (test_navigation.CoordinateTests.test_height_boundaries) ... ok
+test_inertial_example (test_navigation.CoordinateTests.test_inertial_example) ... ok
+test_invalid (test_navigation.CoordinateTests.test_invalid) ... ok
+test_local_basis_equator (test_navigation.CoordinateTests.test_local_basis_equator) ... ok
+test_poles (test_navigation.CoordinateTests.test_poles) ... ok
+test_quaternion (test_navigation.CoordinateTests.test_quaternion) ... ok
+test_rot_preserves_norm (test_navigation.CoordinateTests.test_rot_preserves_norm) ... ok
+test_roundtrip_grid (test_navigation.CoordinateTests.test_roundtrip_grid) ... ok
+test_corruption (test_navigation.DatabaseTests.test_corruption) ... ok
+test_duplicate (test_navigation.DatabaseTests.test_duplicate) ... ok
+test_invalid_schema (test_navigation.DatabaseTests.test_invalid_schema) ... ok
+test_missing (test_navigation.DatabaseTests.test_missing) ... ok
+test_nonfinite_uncertainty (test_navigation.DatabaseTests.test_nonfinite_uncertainty) ... ok
+test_roundtrip_reopen (test_navigation.DatabaseTests.test_roundtrip_reopen) ... ok
+test_timestamp (test_navigation.DatabaseTests.test_timestamp) ... ok
+test_destination (test_navigation.PlanningTests.test_destination) ... ok
+test_advance_revokes (test_navigation.SimulationTests.test_advance_revokes) ... ok
+test_buffer_selective (test_navigation.SimulationTests.test_buffer_selective) ... ok
+test_cancellation (test_navigation.SimulationTests.test_cancellation) ... ok
+test_coexistence_collision (test_navigation.SimulationTests.test_coexistence_collision) ... ok
+test_coexistence_separation (test_navigation.SimulationTests.test_coexistence_separation) ... ok
+test_elapsed_overflow (test_navigation.SimulationTests.test_elapsed_overflow) ... ok
+test_full_buffer (test_navigation.SimulationTests.test_full_buffer) ... ok
+test_no_real_sensor_source (test_navigation.SimulationTests.test_no_real_sensor_source) ... ok
+test_nonfinite (test_navigation.SimulationTests.test_nonfinite) ... ok
+test_repeat_fresh_authorization (test_navigation.SimulationTests.test_repeat_fresh_authorization) ... ok
+test_revocation (test_navigation.SimulationTests.test_revocation) ... ok
+test_single_approval (test_navigation.SimulationTests.test_single_approval) ... ok
+test_sphere_boundary_and_margin (test_navigation.SimulationTests.test_sphere_boundary_and_margin) ... ok
+test_time_interval_touching (test_navigation.SimulationTests.test_time_interval_touching) ... ok
+test_vgl_not_location (test_navigation.SimulationTests.test_vgl_not_location) ... ok
+test_vgl_threshold (test_navigation.SimulationTests.test_vgl_threshold) ... ok
+test_wrong_interval (test_navigation.SimulationTests.test_wrong_interval) ... ok
+test_zero_interval (test_navigation.SimulationTests.test_zero_interval) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 0.016s
+
+OK

@@ -4,6 +4,8 @@
 Start here to investigate time, recurrence, chronology and the C101 hypothesis. This release separates open mathematics, conventional measurements and speculative mechanisms. There is **no verified device capable of sending matter or information into the past**, no validated displacement energy, no certification, and no new physical data in this release.
 
 ## Explore
+- [GPL-01 navigation and checkpoint simulator](navigation/README.md): tested Earth-relative transforms, destination comparisons, synthetic buffer/coexistence models, VGL history and bench-logger architecture.
+- [TB-01 temporal buffer concept](temporal-buffer/README.md): separate speculative research.
 - [Combined Excel research registers](research_registers.xlsx): bibliography, configurations, parts and benchmarks; CSVs remain the canonical plain-text data.
 - [Eight experimental configurations](prototype/CONFIGURATIONS.md): block schematics, energy-channel labels, controls, measurement procedures and scope.
 - [Parts and alternatives (CSV)](prototype/parts.csv), [configuration register (CSV)](prototype/configurations.csv), [trial log (CSV)](validation/trials_template.csv).

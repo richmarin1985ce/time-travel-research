@@ -1,0 +1,96 @@
+{
+  "destination_comparison": {
+    "current": "DEMO-02",
+    "target": "DEMO-01",
+    "frame": "WGS84_ECEF",
+    "relative_enu_m": [
+      0.0,
+      0.0,
+      -2.0
+    ],
+    "ecef_chord_distance_m": 2.0,
+    "utc_label_difference_s": -30.0,
+    "logical_difference_s": -30,
+    "position_sigma_independent_m": 5.0,
+    "uncertainty_assumption": "independent scalar position uncertainties; not a clearance bound",
+    "physical_destination": "unknown",
+    "physical_activation": false
+  },
+  "provenance": "synthetic only",
+  "origin_ecef_m": [
+    6378137.0,
+    0.0,
+    0.0
+  ],
+  "enu_roundtrip_m": [
+    2.0,
+    3.0,
+    4.0
+  ],
+  "buffer": {
+    "mode": "selective",
+    "from_s": 30,
+    "to_s": 0,
+    "simulation_elapsed_s": 30.0,
+    "memory_labels": [
+      "synthetic experience"
+    ],
+    "synthetic_recovery": 0.0,
+    "pass": 1,
+    "physical_activation": false
+  },
+  "coexistence": {
+    "mode": "coexistence",
+    "result": "separate_in_synthetic_model",
+    "earlier": "actor-A",
+    "later": "actor-A:later",
+    "interval_s": [
+      0,
+      30
+    ],
+    "physical_destination": "unknown",
+    "physical_activation": false
+  },
+  "vgl": {
+    "difference_mps2": 0.009999999999999787,
+    "within_threshold": true,
+    "location_verified": false,
+    "destination_verified": false,
+    "physical_activation": false
+  },
+  "events": [
+    [
+      1,
+      "buffer_model",
+      {
+        "from_s": 30,
+        "memory_labels": [
+          "synthetic experience"
+        ],
+        "mode": "selective",
+        "pass": 1,
+        "physical_activation": false,
+        "simulation_elapsed_s": 30.0,
+        "synthetic_recovery": 0.0,
+        "to_s": 0
+      }
+    ],
+    [
+      2,
+      "coexistence_model",
+      {
+        "earlier": "actor-A",
+        "interval_s": [
+          0,
+          30
+        ],
+        "later": "actor-A:later",
+        "mode": "coexistence",
+        "physical_activation": false,
+        "physical_destination": "unknown",
+        "result": "separate_in_synthetic_model"
+      }
+    ]
+  ],
+  "physical_activation": false
+}
