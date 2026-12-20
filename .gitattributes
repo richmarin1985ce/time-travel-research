@@ -11,3 +11,8 @@
 *.scad -text
 *.txt -text
 *.tsv -text
+
+# Exclude historical assets of uncertain provenance from source archives.
+/archive export-ignore
+/papers/Titor-Worldline-Proof.pdf export-ignore
+/papers/Time-Travel-Report-Technical-Extract-pp36-63.pdf export-ignore

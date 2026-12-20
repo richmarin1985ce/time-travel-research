@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this research kit, cite the archived release. See the linked preprint for the main theory."
+title: "Time Travel Research Kit: Recursive Single Vector Universe (RSVU)"
+authors:
+  - family-names: Marin
+    given-names: Rich
+license: CC-BY-4.0
+repository-code: "https://github.com/richmarin1985ce/time-travel-research"
+preferred-citation:
+  type: article
+  title: "The Recursive Single Vector Universe and Time Travel"
+  authors:
+    - family-names: Marin
+      given-names: Rich
+  year: 2026
+  doi: "10.5281/zenodo.25459905"

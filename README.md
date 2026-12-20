@@ -34,3 +34,7 @@ This is not a certified construction manual. The initial physical scope is a non
 Historical drafts and concept illustrations are preserved rather than silently rewritten. Where they differ from the current model, read the dated preprint and unified research note first. For distinctions and known limitations, see the [archive notes](archive/README.md).
 
 Author: Rich Marin — [richmarin.com](https://richmarin.com).
+
+## License and citable releases
+
+Original research materials are shared under [CC BY 4.0](LICENSE.md), subject to the rights exclusions in that notice. The linked preprint has its own DOI. For versioned kit citation and preservation, use the [GitHub releases](https://github.com/richmarin1985ce/time-travel-research/releases) page. Zenodo is connected to archive releases. Prepare each DOI-bearing release from a curated `zenodo-release` snapshot; leave historical and fiction-inspired assets and the two excluded historical documents on `main`. See [release policy](RELEASE_POLICY.md).

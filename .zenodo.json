@@ -1,0 +1,29 @@
+{
+  "title": "Time Travel Research Kit: Recursive Single Vector Universe (RSVU)",
+  "creators": [
+    {
+      "name": "Marin, Rich"
+    }
+  ],
+  "description": "Versioned open research archive accompanying The Recursive Single Vector Universe and Time Travel (doi:10.5281/zenodo.25459905). Includes mathematical working papers, reproducible numerical and symbolic computations, simulated spacetime navigation and checkpoint tools, benchmark and trial registers, and conceptual research materials. RSVU and proposed earlier-arrival mechanisms remain speculative; no verified backward time travel or operational time machine is demonstrated. Historical and fiction-inspired reference assets and selected historical documents are omitted from the citable release pending rights review.",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "upload_type": "software",
+  "language": "eng",
+  "keywords": [
+    "Recursive Single Vector Universe",
+    "RSVU",
+    "time travel",
+    "chronology",
+    "general relativity",
+    "reproducibility",
+    "computational physics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25459905",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}
