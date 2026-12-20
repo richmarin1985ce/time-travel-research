@@ -14,14 +14,12 @@ Public research archive for the **Recursive Single Vector Universe (RSVU)**, sta
 | [Earlier research preprint](papers/RSVU%20-%20Temporal%20Displacement%20and%20Recursive%20Closure.pdf) | December 12, 2026. Stationary-spacetime circulation criterion, localized chronology obstruction, and a conditional geodesic example. |
 | [Unified research note](notes/RSVU_Unified_Research.md) | Current RSVU premises, assumptions, conditional mathematical findings, and open problems. |
 | [Mathematical foundations](papers/RSVU_Time_Travel_Mathematical_Foundations.pdf) | December 3, 2026 draft, including the prescribed Gödel-type geometry and speculative displacement framework. |
-| [Technical extract of the congressional report](papers/Time-Travel-Report-Technical-Extract-pp36-63.pdf) | Original report pages 36–63: C101 0.001, research, computations and listings. Nontechnical allegations and correspondence are outside this technical archive. |
 | [Computations and saved outputs](computations/) | Symbolic curvature calculations, recurrence and closure tests, intersection models, polarity and paired-mode toy simulations. |
 | [Reproduction record](docs/REPRODUCIBILITY.md) | Commands, environments, results and limitations. |
 | [C101/P01 concept and configurations](docs/PROTOTYPE.md) | C101 concept, P01 mechanical fixture, alternative control configurations and parts references. |
 | [Original P01 fixture](prototype/P01/) | Original ZIP, editable OpenSCAD, three STL components and trial template. |
 | [Concept sheets](figures/concept/) / [numerical figures](figures/technical/) | Recovered illustrations and plots. Concept illustrations are not measurements or validated schematics. |
-| [Archive notes](archive/README.md) | Historical and fiction-inspired material, separate from the current physics work. |
-| [Source manifest](SOURCE_MANIFEST.tsv) | Original saved filenames, file sizes, provenance and SHA-256 checksums. |
+| [Source manifest](SOURCE_MANIFEST.tsv) | Original saved filenames, file sizes, provenance and SHA-256 checksums for this curated snapshot. |
 
 ## Research status
 
@@ -31,10 +29,10 @@ The proposed displacement, gravitational assistance and payload coupling mechani
 
 This is not a certified construction manual. The initial physical scope is a non-energized fixture and conventional clock-comparison controls. Do not infer that electrical contact, stored energy or gravitational potential provides a demonstrated time-travel mechanism. No human or animal testing is proposed.
 
-Historical drafts and concept illustrations are preserved rather than silently rewritten. Where they differ from the current model, read the dated preprint and unified research note first. For distinctions and known limitations, see the [archive notes](archive/README.md).
+Historical drafts and concept illustrations are preserved rather than silently rewritten. Where they differ from the current model, read the dated preprint and unified research note first. Historical and fiction-inspired materials remain on the working branch, outside this release.
 
 Author: Rich Marin — [richmarin.com](https://richmarin.com).
 
 ## License and citable releases
 
-Original research materials are shared under [CC BY 4.0](LICENSE.md), subject to the rights exclusions in that notice. The linked preprint has its own DOI. For versioned kit citation and preservation, use the [GitHub releases](https://github.com/richmarin1985ce/time-travel-research/releases) page. Zenodo is connected to archive releases. Prepare each DOI-bearing release from a curated `zenodo-release` snapshot; leave historical and fiction-inspired assets and the two excluded historical documents on `main`. See [release policy](RELEASE_POLICY.md).
+Original research materials are shared under [CC BY 4.0](LICENSE.md), subject to the rights exclusions in that notice. The linked preprint has its own DOI. For versioned kit citation and preservation, use the [GitHub releases](https://github.com/richmarin1985ce/time-travel-research/releases) page. Zenodo is connected to archive releases. This is the curated v0.02.1 snapshot (20 December 2026); the historical and fiction-inspired material and two historical documents are excluded. See [release policy](RELEASE_POLICY.md).

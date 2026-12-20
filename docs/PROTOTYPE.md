@@ -4,7 +4,7 @@
 
 The C101 revision 0.001 is a proposed compact apparatus intended to displace its own assembly and an attached small inert payload. A source-independent, controllable physical displacement mechanism has not been established. The recovered C204/RSVU P01 ZIP is a **passive mechanical fixture**, not a constructed C101 device or an electrical design. The names and versions are related research records, not interchangeable hardware revisions.
 
-Read the original C101 description on pp. 38–40 of the [technical report extract](../papers/Time-Travel-Report-Technical-Extract-pp36-63.pdf) (printed page numbers retained), and the [P01 README](../prototype/P01/README.txt). Prior illustrations are in [concept sheets](../figures/concept/). These include proposed estimates or conceptual field patterns; none constitute measured operating requirements.
+Read the [P01 README](../prototype/P01/README.txt). The historical technical report extract is preserved on the working branch and omitted from this curated release. Prior illustrations are in [concept sheets](../figures/concept/). These include proposed estimates or conceptual field patterns; none constitute measured operating requirements.
 
 ## Preserved mechanical files
 

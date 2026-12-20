@@ -1,11 +1,4 @@
 repository_path	original_saved_filename	sha256	bytes	provenance
-archive/C204-concept-art/C204 Time Displacement Unit Cutaway(1).png	C204 Time Displacement Unit Cutaway(1).png	8252149d269120723507cddffb9f89d1c49d75079213bf88851a3cf36342702b	2375815	Original bytes
-archive/C204-concept-art/C204 Time Displacement Unit Cutaway.png	C204 Time Displacement Unit Cutaway.png	801a7bf6df267e1add14cc6ed49f752ea891c51392ff45c2c3a7f180f64163a3	2465337	Original bytes
-archive/C204-concept-art/C204_original_major_systems_schematic.jpg	C204_original_major_systems_schematic.jpg	51c76063a1a7d00f11c9ca7144d617647022435f89751281ef990522d68e5142	110645	Original bytes
-archive/C204-concept-art/John Titor Time Travel Schematic.png	John Titor Time Travel Schematic.png	d85aa275ca2856c14c0f71e73bbad29591d8015dd1c791758f144e5d48324589	382940	Original bytes
-archive/C204-concept-art/Kerr field time-field schematic diagram.png	Kerr field time-field schematic diagram.png	a632acd41782ab1a21faa0e1c75d468d4d4dd9da295677281a68207a2cbde6d4	1327670	Original bytes
-archive/fiction-inspired/Gallifreyan RSVU Mathematical Infographic.png	Gallifreyan RSVU Mathematical Infographic.png	9eb4e1a4c8eaf2af8049275dd21a17bdddcd6c1a20905d28287c6664979c3d7e	3340087	Original bytes
-archive/fiction-inspired/rsvu_rosetta.py	rsvu_rosetta.py	a4d10d4456e0821d3f122b18e445db46e435468cf6dc296d03d0bf5096297b99	9271	Original bytes
 computations/paired_modes.py	paired_modes.py	da1ca7119378d2599797f3f8f30a2ed47bf6c9ac7e02e200e6d39d99f70e05e9	2078	Original bytes
 computations/paired_modes_sweep.csv	paired_modes_sweep.csv	d3d7773b89d2ecdc115c608303f8994b58fcc9ddc9b06c8fb0da39690a02387a	3696	Original bytes
 computations/rsvu_closure_tests.py	rsvu_closure_tests.py	a801cb9ac74853fb1832c2106529dc70fa0e8f6dbc3fe6b5fc5516dd6c74f4e6	1948	Original bytes
@@ -56,7 +49,6 @@ notes/RSVU_Unified_Research.md	RSVU_Unified_Research.md	1ab2f78b2f3e3fb665172aba
 notes/rsvu_research_pass_02.md	rsvu_research_pass_02.md	0d9ac362e33b6004676ec6a85eab40066e2590c66e1817e73b7516896c33baeb	5965	Original bytes
 papers/RSVU - Temporal Displacement and Recursive Closure.pdf	RSVU - Temporal Displacement and Recursive Closure.pdf	2c864dad453bf1dd08021e1ac14a96057ab5526f109b2ab8fd70aae064292670	119597	Original bytes
 papers/RSVU_Time_Travel_Mathematical_Foundations.pdf	RSVU_Time_Travel_Mathematical_Foundations.pdf	533ac982b243066e0af8b1e1e02bb6056f6a85d3eabe63c01abd079ba7d3d076	280477	Original bytes
-papers/Titor-Worldline-Proof.pdf	Titor-Worldline-Proof.pdf	99add7f8e8ca12ea7c047c76996b1d1623a09c61c216f20d0cbb4485e64ece3f	343379	Original bytes
 prototype/P01/README.txt	c204_prototype01.zip :: README.txt	79b28adb35c53e442eb67445000022280a9b9e6240c534d28e2e7d80f38399ab	1742	Extracted unmodified ZIP member
 prototype/P01/base.stl	c204_prototype01.zip :: base.stl	469348a4f9d016d89eace7eb4bae713a5ceac4742bde3587b25e97812e0ba1a1	379023	Extracted unmodified ZIP member
 prototype/P01/c204_prototype01.zip	c204_prototype01.zip	285c18d5d0d452e3f6eeec1ded5819cce8ff6abbee7734586474ba3ed69bdaae	49557	Original bytes
@@ -64,4 +56,3 @@ prototype/P01/carrier.stl	c204_prototype01.zip :: carrier.stl	63100eb81fc1964b22
 prototype/P01/fixture.scad	c204_prototype01.zip :: fixture.scad	2caec51b3af1fe76464e01a099cb643308a533af4dc6b08038d3c586d0ea6656	1614	Extracted unmodified ZIP member
 prototype/P01/tray.stl	c204_prototype01.zip :: tray.stl	74724dcf67c973b2462fd2240b2f550b17ebba85e3510ed83cf0d76a63706888	126240	Extracted unmodified ZIP member
 prototype/P01/trials.csv	c204_prototype01.zip :: trials.csv	21e534a3b6889f058af3b9bc7ea12001a18b58c804c34094406ad229404a5d2f	1778	Extracted unmodified ZIP member
-papers/Time-Travel-Report-Technical-Extract-pp36-63.pdf	The Time Travel Report to Congress.pdf, pages 36–63	5946d83d6af53b3f54bace8a11f1f6c5685f87052dc49d0610105e7703d409da	149399	Derived technical-only extract, original pagination preserved
