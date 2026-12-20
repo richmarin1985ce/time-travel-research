@@ -10,7 +10,8 @@ Public research archive for the **Recursive Single Vector Universe (RSVU)**, sta
 
 | Material | Description |
 | --- | --- |
-| [Latest research preprint](papers/RSVU%20-%20Temporal%20Displacement%20and%20Recursive%20Closure.pdf) | December 12, 2026. Stationary-spacetime circulation criterion, localized chronology obstruction, and a conditional geodesic example. |
+| [The Recursive Single Vector Universe and Time Travel](https://doi.org/10.5281/zenodo.25459905) | December 20, 2026. Public Zenodo preprint with reproducibility materials; version 1.0, CC BY 4.0. Not peer reviewed. |
+| [Earlier research preprint](papers/RSVU%20-%20Temporal%20Displacement%20and%20Recursive%20Closure.pdf) | December 12, 2026. Stationary-spacetime circulation criterion, localized chronology obstruction, and a conditional geodesic example. |
 | [Unified research note](notes/RSVU_Unified_Research.md) | Current RSVU premises, assumptions, conditional mathematical findings, and open problems. |
 | [Mathematical foundations](papers/RSVU_Time_Travel_Mathematical_Foundations.pdf) | December 3, 2026 draft, including the prescribed Gödel-type geometry and speculative displacement framework. |
 | [Technical extract of the congressional report](papers/Time-Travel-Report-Technical-Extract-pp36-63.pdf) | Original report pages 36–63: C101 0.001, research, computations and listings. Nontechnical allegations and correspondence are outside this technical archive. |
